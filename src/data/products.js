@@ -1,0 +1,152 @@
+export const products = [
+  {
+    id: 1,
+    title: "Phantom GTR",
+    category: "Custom Vehicle",
+    description: "A showpiece supercar tuned for premium roleplay, with responsive custom handling, HQ interior detail, full upgrade support, and optimized LODs.",
+    price: 9.99,
+    originalPrice: 19.99,
+    image: "/custom-vehicle.png",
+    badge: "sale",
+    rating: 4.9,
+    reviews: 127,
+    features: ["Custom Handling", "HQ Interior", "Optimized LODs", "Tuning Support"],
+  },
+  {
+    id: 2,
+    title: "Tactical Interceptor",
+    category: "Emergency Vehicle",
+    description: "Patrol-ready pursuit vehicle with synced emergency lighting, a clean siren setup, custom liveries, and stable handling for serious LEO operations.",
+    price: 7.99,
+    originalPrice: null,
+    image: "/police-vehicle.png",
+    badge: "popular",
+    rating: 4.8,
+    reviews: 203,
+    features: ["ELS Compatible", "Custom Liveries", "Working Lights", "Siren Pack"],
+  },
+  {
+    id: 3,
+    title: "MX Garage V2",
+    category: "MLO Interior",
+    description: "A complete mechanic hub with animated bay doors, custom lighting, target-ready props, and space for repairs, tuning, and crew hangouts.",
+    price: 14.99,
+    originalPrice: 24.99,
+    image: "/garage-mlo.png",
+    badge: "sale",
+    rating: 5.0,
+    reviews: 89,
+    features: ["Animated Doors", "Interactive Props", "Custom Lighting", "Target Support"],
+  },
+  {
+    id: 4,
+    title: "Sakura Drift S15",
+    category: "Custom Vehicle",
+    description: "Widebody JDM drift build with slide-friendly physics, animated aero, tire-smoke effects, and four liveries made for meets and street events.",
+    price: 8.49,
+    originalPrice: null,
+    image: "/drift-car.png",
+    badge: "new",
+    rating: 4.7,
+    reviews: 56,
+    features: ["Widebody Kit", "Drift Physics", "Tire Smoke FX", "4 Liveries"],
+  },
+  {
+    id: 5,
+    title: "Nexus HUD Pro",
+    category: "Script",
+    description: "Clean drag-and-drop HUD for ESX and QBCore, covering vitals, hunger, thirst, armor, and minimap flow with low-resmon performance.",
+    price: 4.99,
+    originalPrice: 9.99,
+    image: "/hud-script.png",
+    badge: "sale",
+    rating: 4.9,
+    reviews: 341,
+    features: ["Drag & Drop", "Fully Configurable", "ESX/QBCore", "Low Resmon"],
+  },
+  {
+    id: 6,
+    title: "Skyline Penthouse",
+    category: "MLO Interior",
+    description: "Luxury rooftop residence with pool, helipad, skyline views, custom props, and furnished or unfurnished layouts for premium RP scenes.",
+    price: 12.99,
+    originalPrice: null,
+    image: "/mansion-mlo.png",
+    badge: "popular",
+    rating: 4.8,
+    reviews: 112,
+    features: ["Rooftop Pool", "Helipad", "2 Variants", "Custom Props"],
+  },
+];
+
+export const categories = [
+  { id: "all", label: "All Products", icon: "bolt" },
+  { id: "Custom Vehicle", label: "Vehicles", icon: "car" },
+  { id: "Script", label: "Scripts", icon: "code" },
+  { id: "MLO Interior", label: "MLO Interiors", icon: "building" },
+  { id: "Emergency Vehicle", label: "Emergency", icon: "siren" },
+];
+
+export const stats = [
+  { value: "500+", label: "Products Sold" },
+  { value: "200+", label: "Happy Customers" },
+  { value: "4.9", label: "Average Rating" },
+  { value: "24/7", label: "Support" },
+];
+
+export const features = [
+  {
+    icon: "dollar",
+    title: "Unbeatable Prices",
+    description: "Get premium quality scripts and models at the most affordable prices in the FiveM market. We believe quality shouldn't break the bank.",
+  },
+  {
+    icon: "bolt",
+    title: "Optimized Performance",
+    description: "Every resource is built with performance in mind. Low resmon, optimized textures, and clean code to keep your server running smooth.",
+  },
+  {
+    icon: "shield",
+    title: "Secure & Reliable",
+    description: "All products are escrowed and protected. Regular updates and bug fixes to ensure everything works perfectly with the latest FiveM builds.",
+  },
+  {
+    icon: "palette",
+    title: "Fully Customizable",
+    description: "Easy configuration files and documentation. Customize colors, positions, and features - make it truly yours without touching the code.",
+  },
+  {
+    icon: "wrench",
+    title: "ESX & QBCore Ready",
+    description: "Full compatibility with both ESX and QBCore frameworks. Drop-in installation with clear setup guides for every product.",
+  },
+  {
+    icon: "message",
+    title: "24/7 Discord Support",
+    description: "Join our active Discord community for instant support, feature requests, and sneak peeks at upcoming releases.",
+  },
+];
+
+export const testimonials = [
+  {
+    name: "Jake M.",
+    role: "Server Owner",
+    text: "Matrix Studios has the best price-to-quality ratio I've found. Their vehicle mods are insanely detailed and the support team is always responsive.",
+    rating: 5,
+    avatar: "JM",
+  },
+  {
+    name: "Sarah K.",
+    role: "Developer",
+    text: "The HUD script is incredibly well-coded. Clean, documented, and the config is so easy to customize. Honestly worth 3x the price they charge.",
+    rating: 5,
+    avatar: "SK",
+  },
+  {
+    name: "DriftKing",
+    role: "Community Leader",
+    text: "We've been using their MLOs and vehicles for months. Zero issues, great performance. Our players love the quality. Highly recommended!",
+    rating: 5,
+    avatar: "DK",
+  },
+];
